@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="SIP Sniffer logo">
+  <rect width="512" height="512" rx="112" fill="#EE7B5B"/>
+  <!-- head: skin, then the face -->
+  <path d="M256 80C336 80 376 126 376 196C376 250 362 282 362 330C362 396 318 440 256 440S150 396 150 330C150 282 136 250 136 196C136 126 176 80 256 80Z" fill="#A62B34"/>
+  <path d="M256 108C318 108 348 144 348 198C348 250 334 284 334 330C334 380 302 412 256 412S178 380 178 330C178 284 164 250 164 198C164 144 194 108 256 108Z" fill="#F4A63A"/>
+  <!-- long bloodhound ears -->
+  <path d="M190 92C130 84 84 128 70 200C56 272 62 348 98 364C138 380 160 320 164 258C168 200 200 160 190 92Z" fill="#3B2116"/>
+  <path d="M322 92C382 84 428 128 442 200C456 272 450 348 414 364C374 380 352 320 348 258C344 200 312 160 322 92Z" fill="#3B2116"/>
+  <!-- phone keypad -->
+  <g fill="#FFF6E8">
+    <circle cx="224" cy="142" r="11"/><circle cx="256" cy="142" r="11"/><circle cx="288" cy="142" r="11"/>
+    <circle cx="224" cy="174" r="11"/><circle cx="256" cy="174" r="11"/><circle cx="288" cy="174" r="11"/>
+    <circle cx="224" cy="206" r="11"/><circle cx="256" cy="206" r="11"/><circle cx="288" cy="206" r="11"/>
+  </g>
+  <!-- eyes -->
+  <circle cx="207" cy="258" r="15" fill="#3B2116"/>
+  <circle cx="305" cy="258" r="15" fill="#3B2116"/>
+  <!-- nose and mouth -->
+  <path d="M256 284C292 284 310 298 306 318C302 340 278 354 256 354S210 340 206 318C202 298 220 284 256 284Z" fill="#3B2116"/>
+  <path d="M256 350V372M218 374C230 390 248 388 256 372C264 388 282 390 294 374" fill="none" stroke="#3B2116" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
